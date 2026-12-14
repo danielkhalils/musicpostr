@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {
   Award,
   Disc,
@@ -553,13 +554,22 @@ export default function HomePage() {
           <p className="text-xs text-center sm:text-left">
             © {new Date().getFullYear()} Musicpostr. Todos os direitos reservados.
           </p>
-          <a
-            href="mailto:contato@musicpostr.app"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-foreground transition-colors"
-          >
-            <Mail className="h-3.5 w-3.5" />
-            contato@musicpostr.app
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-4 text-xs">
+            <Link
+              to="/privacidade"
+              className="font-semibold text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Política de Privacidade
+            </Link>
+            <span className="text-border">•</span>
+            <a
+              href="mailto:contato@musicpostr.app"
+              className="inline-flex items-center gap-1.5 font-semibold text-muted-foreground hover:text-foreground transition-colors"
+            >
+              <Mail className="h-3.5 w-3.5" />
+              contato@musicpostr.app
+            </a>
+          </div>
         </div>
       </footer>
     </div>
