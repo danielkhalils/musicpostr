@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import HomePage from "./pages/Home/HomePage";
+import PrivacyPolicyPage from "./pages/Privacy/PrivacyPolicyPage";
 import { Navbar } from "./components/Navbar/Navbar";
 import { ScrollToTop } from "./components/ScrollToTop";
 
@@ -12,6 +13,8 @@ function App() {
         <main>
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/privacidade" element={<PrivacyPolicyPage />} />
+            <Route path="/privacy" element={<PrivacyPolicyPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
